@@ -1,1 +1,0 @@
-# Selenium JavaScript Demo project
